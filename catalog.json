@@ -1,0 +1,35 @@
+{
+  "catalog_version": 1,
+  "discord_invite": "https://discord.gg/y6aQGkBuxX",
+  "packs": [
+    {
+      "id": "ggadventure",
+      "name": "GgAdventureDuck",
+      "instance_folder": "",
+      "version": "1.0",
+      "minecraft": "1.21.1",
+      "loader": "NeoForge",
+      "download_url": "https://github.com/SiSoyAlexi/ChikiPerras-Launcher/releases/download/Modpack-1.0/GgAdventureDuck.zip",
+      "description": "Modpack de aventuras con dragones, magia, bosses por descubrir",
+      "changelog": "",
+      "server_ip": "",
+      "temporal": false,
+      "expires": "",
+      "cover_url": "",
+      "mods_count": 0,
+      "size": "",
+      "categories": [
+        "RPG"
+      ]
+    }
+  ],
+  "news": [
+    {
+      "id": "bienvenida",
+      "title": "¡Bienvenidos a ChikiPerras Launcher! :flying_saucer:",
+      "date": "2026-12-18",
+      "tag": "Grupo",
+      "body": "¡Ya está aquí el launcher oficial de ChikiPerras! Desde aquí van a recibir los modpacks del grupo, sus actualizaciones y las novedades, sin tener que andar buscando enlaces.\nInstalen su modpack, denle a Jugar y nos vemos dentro. Si algo falla, pidan ayuda en el Discord del grupo."
+    }
+  ]
+}
